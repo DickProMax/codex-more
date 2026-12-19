@@ -16,3 +16,4 @@
 不带参数运行 codex-more.exe 只打开管理器。命令行参数 --check、--roster、--self-test 不启动官方 Codex。实例启动与登录需用户明确操作；双账号登录不属于自动测试范围。
 
 本仓库只含源代码与独立设计的项目图标，不提供官方品牌资源、已编译程序或发行包。
+版本约定见 [VERSIONING.md](VERSIONING.md)。
